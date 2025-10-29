@@ -83,7 +83,7 @@ Team [AlphaDevs](https://alphadevs.dev) 👇
 [Harsh Tyagi](https://github.com/mr-harshtyagi)
 [Yashasvi Chaudhary](https://github.com/0xyshv)
 
-### Twitter / X
+### Twitter / Xx
 
 [Harsh Tyagi](https://twitter.com/mr_harshtyagi)
 [Yashasvi Chaudhary](https://twitter.com/0xyshv)
